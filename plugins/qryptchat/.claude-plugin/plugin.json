@@ -1,0 +1,10 @@
+{
+  "name": "qryptchat",
+  "version": "0.1.0",
+  "description": "qrypt.chat for Claude Code: read and send end-to-end encrypted (ML-KEM-1024) chats, start DMs and @mention people, through the local qc MCP server. Encryption happens on your machine; the server only sees ciphertext.",
+  "author": { "name": "Profullstack", "url": "https://profullstack.com" },
+  "homepage": "https://qrypt.chat",
+  "repository": "https://github.com/profullstack/claude-plugins",
+  "license": "MIT",
+  "keywords": ["chat", "e2ee", "encryption", "post-quantum", "notifications", "agents", "mcp"]
+}

@@ -9,6 +9,7 @@ works in Claude Code, claude.ai, the Claude apps and ChatGPT.
 | **r4ck** | `https://r4ck.dev/api/mcp` | Search every VPS, cloud, bare metal, GPU and PaaS offer for sale by spec, price and place. No key needed to search. See [r4ck.dev](https://r4ck.dev). |
 | **board-saas** | `https://board.saas.pit.world/mcp` | Hosted AI board meeting on a decision: five advisors give verdicts and debate, a chair writes the minutes. First meeting free, then $9. See [board.saas.pit.world](https://board.saas.pit.world). |
 | **cheapestwayz** | `https://cheapestwayz.com/mcp` | Find the cheapest way to get something done: priced DIY, online and local methods ranked by cost, local quotes, referral links and earnings. Reading needs no account; OAuth sign-in (email link or CoinPay) for the rest. See [cheapestwayz.com](https://cheapestwayz.com). |
+| **qryptchat** | local: `npx -y @profullstack/qryptchat mcp` (stdio) | End-to-end encrypted (ML-KEM-1024) chat on qrypt.chat: read chats, send messages, DMs and @mentions. Runs on your machine, so the server only sees ciphertext; sign in once with `qc login`. See [qrypt.chat](https://qrypt.chat). |
 | **threatcrush** | `https://threatcrush.com/api/mcp?login` (connectors) / `/api/mcp` (Claude Code) | Security findings and triage, incidents, IP/domain/file-hash reputation, fleet, webhooks. |
 
 ## Claude Code
@@ -22,6 +23,7 @@ works in Claude Code, claude.ai, the Claude apps and ChatGPT.
 /plugin install cheapestwayz@profullstack
 /plugin install boardroom@profullstack
 /plugin install agentic-advisor-finance@profullstack
+/plugin install qryptchat@profullstack
 ```
 
 **agentic-advisor-finance** is not an MCP server either: it adds `/agentic-advisor-finance:analyze`,

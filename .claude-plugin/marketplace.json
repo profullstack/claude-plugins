@@ -5,7 +5,7 @@
     "url": "https://profullstack.com"
   },
   "metadata": {
-    "description": "Profullstack plugins for Claude Code: c0mpute (hosting, chat on open models), ThreatCrush security, r4ck server search, Board as a Service, the boardroom advisors, CheapestWayz and the Agentic Advisor: Finance commands. Remote MCP servers, OAuth sign-in where an account is needed."
+    "description": "Profullstack plugins for Claude Code: c0mpute (hosting, chat on open models), ThreatCrush security, r4ck server search, Board as a Service, the boardroom advisors, CheapestWayz, the Agentic Advisor: Finance commands and qrypt.chat encrypted chat. Remote MCP servers with OAuth sign-in where an account is needed; qryptchat runs locally."
   },
   "plugins": [
     {
@@ -62,6 +62,13 @@
       "description": "Agentic Advisor: Finance: /analyze, /cashflow, /runway, /pnl, /spend, /forecast and /board slash commands over your connected finance tools (Mercury, CoinPay, QuickBooks) or a CSV, with validated numbers.",
       "category": "productivity",
       "homepage": "https://c0mpute.com/advisor/finance"
+    },
+    {
+      "name": "qryptchat",
+      "source": "./plugins/qryptchat",
+      "description": "End-to-end encrypted (ML-KEM-1024) chat on qrypt.chat: read chats, send messages, DMs and @mentions through the local qc MCP server.",
+      "category": "productivity",
+      "homepage": "https://qrypt.chat"
     }
   ]
 }
