@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "qryptchat": {
+      "command": "npx",
+      "args": ["-y", "@profullstack/qryptchat", "mcp"]
+    }
+  }
+}
